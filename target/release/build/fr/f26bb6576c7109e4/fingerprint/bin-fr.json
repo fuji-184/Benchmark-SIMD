@@ -1,0 +1,1 @@
+{"rustc":18071862165218894360,"features":"[]","declared_features":"[]","target":12144081322749227909,"profile":854319013279132213,"path":4942398508502643691,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/build/fr/f26bb6576c7109e4/fingerprint/dep-bin-fr","fingerprint":"mtime"}}],"rustflags":["-C","target-cpu=native"],"config":12296471850835478129,"compile_kind":0}
